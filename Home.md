@@ -1,0 +1,2 @@
+# Welcome! 
+Welcome to the The-Occult-Wiki wiki! Here you will find all sorts of pages involving the Occult from a variety of different traditions across the globe. ![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi0.wp.com%2Fthebirchgrove.com%2Fwp-content%2Fuploads%2F2016%2F01%2Fpentagram.png&f=1&nofb=1) This is a work in progress and was created June 21, 2021, any help is appreciated and can be contacted at spartaninafield1@gmail.com. 
